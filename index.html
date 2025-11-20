@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Modern Image Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="header">
+      <div class="title-block">
+        <h1>Modern Image Gallery</h1>
+        <p>Click any image to open full view. Use arrow keys & ESC.</p>
+      </div>
+      <div class="badge">
+        <span class="badge-dot"></span>
+        <span>Interactive · Responsive · JS</span>
+      </div>
+    </header>
+
+    <section class="gallery-wrapper">
+      <div class="gallery-grid" id="gallery">
+
+        <div class="gallery-item" data-index="0">
+          <img src="img1.jpg" alt="Gallery Image 1" />
+          <div class="gallery-meta">
+            <span>Image 1</span>
+            <span class="tag-pill">Featured</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-index="1">
+          <img src="img2.jpg" alt="Gallery Image 2" />
+          <div class="gallery-meta">
+            <span>Image 2</span>
+            <span class="tag-pill">Landscape</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-index="2">
+          <img src="img3.jpg" alt="Gallery Image 3" />
+          <div class="gallery-meta">
+            <span>Image 3</span>
+            <span class="tag-pill">Portrait</span>
+          </div>
+        </div>
+
+        
+
+      </div>
+
+      <div class="hint">
+        <span>💡 Tip: Click any image to open lightbox & navigate with arrows.</span>
+        <span>
+          Keyboard:
+          <span class="kbd">←</span>
+          <span class="kbd">→</span>
+          <span class="kbd">Esc</span>
+        </span>
+      </div>
+    </section>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="closeBtn">&times;</button>
+
+      <div class="lightbox-img-wrapper">
+        <button class="nav-btn left" id="prevBtn">&#10094;</button>
+        <img src="" alt="Preview" class="lightbox-img" id="lightboxImage" />
+        <button class="nav-btn right" id="nextBtn">&#10095;</button>
+      </div>
+
+      <div class="lightbox-toolbar">
+        <strong id="lightboxTitle">Image</strong>
+        <div class="lightbox-counter" id="lightboxCounter">1 / 6</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
